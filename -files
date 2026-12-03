@@ -1,2276 +1,0 @@
-README.md:1: trailing whitespace.
-[32m+[m[32m# enterprise-linux-administration[m[41m[m
-README.md:2: trailing whitespace.
-[32m+[m[32mLinux System Administration Practical Lab using Rocky Linux 9[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/LICENSE:1: trailing whitespace.
-[32m+[m[32mMIT License[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/LICENSE:2: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/LICENSE:3: trailing whitespace.
-[32m+[m[32mCopyright (c) 2026 Project Author[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/LICENSE:4: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/LICENSE:5: trailing whitespace.
-[32m+[m[32mPermission is hereby granted, free of charge, to any person obtaining a copy[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/LICENSE:6: trailing whitespace.
-[32m+[m[32mof this software and associated documentation files (the "Software"), to deal[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/LICENSE:7: trailing whitespace.
-[32m+[m[32min the Software without restriction, including without limitation the rights[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/LICENSE:8: trailing whitespace.
-[32m+[m[32mto use, copy, modify, merge, publish, distribute, sublicense, and/or sell[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/LICENSE:9: trailing whitespace.
-[32m+[m[32mcopies of the Software, and to permit persons to whom the Software is[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/LICENSE:10: trailing whitespace.
-[32m+[m[32mfurnished to do so, subject to the following conditions:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/LICENSE:11: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/LICENSE:12: trailing whitespace.
-[32m+[m[32mThe above copyright notice and this permission notice shall be included in all[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/LICENSE:13: trailing whitespace.
-[32m+[m[32mcopies or substantial portions of the Software.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/LICENSE:14: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/LICENSE:15: trailing whitespace.
-[32m+[m[32mTHE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/LICENSE:16: trailing whitespace.
-[32m+[m[32mIMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/LICENSE:17: trailing whitespace.
-[32m+[m[32mFITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:1: trailing whitespace.
-[32m+[m[32m# Enterprise Linux Administration Lab[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:2: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:3: trailing whitespace.
-[32m+[m[32mA practical Linux administration project built to practise the skills covered in Red Hat System Administration I (RH124) and Red Hat System Administration II (RH134).[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:4: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:5: trailing whitespace.
-[32m+[m[32mThis repository documents the design, configuration, testing, and troubleshooting of a small two-machine Linux environment using Rocky Linux 9.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:6: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:7: trailing whitespace.
-[32m+[m[32m## Project goals[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:8: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:9: trailing whitespace.
-[32m+[m[32m- Administer local users, groups, sudo access, and file permissions.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:10: trailing whitespace.
-[32m+[m[32m- Configure disks, partitions, LVM, XFS, and persistent mounts.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:11: trailing whitespace.
-[32m+[m[32m- Manage networking, SSH, and systemd services.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:12: trailing whitespace.
-[32m+[m[32m- Apply basic host security with SELinux and firewalld.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:13: trailing whitespace.
-[32m+[m[32m- Share files from a server to a client using NFS and AutoFS.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:14: trailing whitespace.
-[32m+[m[32m- Write Bash scripts for repeatable administration tasks.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:15: trailing whitespace.
-[32m+[m[32m- Keep clear records of tests, issues, and fixes.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:16: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:17: trailing whitespace.
-[32m+[m[32m## Lab design[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:18: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:19: trailing whitespace.
-[32m+[m[32m| Host | Hostname | Main role |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:20: trailing whitespace.
-[32m+[m[32m|---|---|---|[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:21: trailing whitespace.
-[32m+[m[32m| Server | `linux-server01` | Storage, NFS export, administration |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:22: trailing whitespace.
-[32m+[m[32m| Client | `linux-client01` | Remote access and NFS client tests |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:23: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:24: trailing whitespace.
-[32m+[m[32mExample private addresses (replace with the addresses assigned in your VM network):[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:25: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:26: trailing whitespace.
-[32m+[m[32m- Server: `192.168.56.10/24`[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:27: trailing whitespace.
-[32m+[m[32m- Client: `192.168.56.20/24`[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:28: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:29: trailing whitespace.
-[32m+[m[32mSuggested VM resources:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:30: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:31: trailing whitespace.
-[32m+[m[32m| Resource | Server | Client |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:32: trailing whitespace.
-[32m+[m[32m|---|---:|---:|[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:33: trailing whitespace.
-[32m+[m[32m| vCPU | 2 | 2 |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:34: trailing whitespace.
-[32m+[m[32m| RAM | 2–4 GB | 2 GB |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:35: trailing whitespace.
-[32m+[m[32m| System disk | 30 GB | 20 GB |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:36: trailing whitespace.
-[32m+[m[32m| Extra disk | 10 GB | Not required |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:37: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:38: trailing whitespace.
-[32m+[m[32mUse a private network shared by both VMs. The IP addresses above are examples, not values to copy blindly.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:39: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:40: trailing whitespace.
-[32m+[m[32m## Repository contents[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:41: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:42: trailing whitespace.
-[32m+[m[32m```text[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:43: trailing whitespace.
-[32m+[m[32menterprise-linux-administration/[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:44: trailing whitespace.
-[32m+[m[32m├── README.md[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:45: trailing whitespace.
-[32m+[m[32m├── .gitignore[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:46: trailing whitespace.
-[32m+[m[32m├── LICENSE[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:47: trailing whitespace.
-[32m+[m[32m├── docs/[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:48: trailing whitespace.
-[32m+[m[32m│   ├── 01-lab-setup.md[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:49: trailing whitespace.
-[32m+[m[32m│   ├── 02-users-permissions.md[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:50: trailing whitespace.
-[32m+[m[32m│   ├── 03-storage-lvm.md[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:51: trailing whitespace.
-[32m+[m[32m│   ├── 04-networking-ssh.md[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:52: trailing whitespace.
-[32m+[m[32m│   ├── 05-services-security.md[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:53: trailing whitespace.
-[32m+[m[32m│   ├── 06-nfs-autofs.md[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:54: trailing whitespace.
-[32m+[m[32m│   ├── 07-bash-automation.md[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:55: trailing whitespace.
-[32m+[m[32m│   ├── 08-troubleshooting.md[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:56: trailing whitespace.
-[32m+[m[32m│   ├── 09-validation.md[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:57: trailing whitespace.
-[32m+[m[32m│   ├── network-plan.md[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:58: trailing whitespace.
-[32m+[m[32m│   ├── troubleshooting-log.md[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:59: trailing whitespace.
-[32m+[m[32m│   └── completion-checklist.md[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:60: trailing whitespace.
-[32m+[m[32m├── diagrams/[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:61: trailing whitespace.
-[32m+[m[32m│   └── architecture.mmd[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:62: trailing whitespace.
-[32m+[m[32m├── config-examples/[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:63: trailing whitespace.
-[32m+[m[32m│   ├── exports.example[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:64: trailing whitespace.
-[32m+[m[32m│   ├── auto.master.example[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:65: trailing whitespace.
-[32m+[m[32m│   └── shared.autofs.example[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:66: trailing whitespace.
-[32m+[m[32m├── scripts/[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:67: trailing whitespace.
-[32m+[m[32m│   ├── system_report.sh[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:68: trailing whitespace.
-[32m+[m[32m│   ├── backup_directory.sh[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:69: trailing whitespace.
-[32m+[m[32m│   ├── create_users.sh[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:70: trailing whitespace.
-[32m+[m[32m│   └── check_lab.sh[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:71: trailing whitespace.
-[32m+[m[32m└── sample-data/[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:72: trailing whitespace.
-[32m+[m[32m    └── users-to-create.txt[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:73: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:74: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:75: trailing whitespace.
-[32m+[m[32m## Recommended execution order[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:76: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:77: trailing whitespace.
-[32m+[m[32m1. Read `docs/01-lab-setup.md` and prepare both VMs.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:78: trailing whitespace.
-[32m+[m[32m2. Complete the user and permission tasks.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:79: trailing whitespace.
-[32m+[m[32m3. Add and configure the server's extra virtual disk for LVM.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:80: trailing whitespace.
-[32m+[m[32m4. Configure network access and SSH.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:81: trailing whitespace.
-[32m+[m[32m5. Configure and test services, firewalld, and SELinux.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:82: trailing whitespace.
-[32m+[m[32m6. Configure NFS on the server and AutoFS on the client.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:83: trailing whitespace.
-[32m+[m[32m7. Run and test the Bash scripts.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:84: trailing whitespace.
-[32m+[m[32m8. Complete the validation checklist and add your own evidence.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:85: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:86: trailing whitespace.
-[32m+[m[32m## Run the scripts[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:87: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:88: trailing whitespace.
-[32m+[m[32mRead each script before running it. The scripts are intended for a disposable learning environment.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:89: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:90: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:91: trailing whitespace.
-[32m+[m[32mchmod +x scripts/*.sh[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:92: trailing whitespace.
-[32m+[m[32m./scripts/system_report.sh[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:93: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:94: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:95: trailing whitespace.
-[32m+[m[32mCreate the sample users (review the input file first):[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:96: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:97: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:98: trailing whitespace.
-[32m+[m[32msudo ./scripts/create_users.sh sample-data/users-to-create.txt[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:99: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:100: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:101: trailing whitespace.
-[32m+[m[32mCreate a backup of a test directory:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:102: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:103: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:104: trailing whitespace.
-[32m+[m[32mmkdir -p ~/project-test/source ~/project-test/backups[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:105: trailing whitespace.
-[32m+[m[32mecho "Linux administration lab" > ~/project-test/source/notes.txt[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:106: trailing whitespace.
-[32m+[m[32msudo ./scripts/backup_directory.sh ~/project-test/source ~/project-test/backups[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:107: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:108: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:109: trailing whitespace.
-[32m+[m[32mRun basic read-only checks:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:110: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:111: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:112: trailing whitespace.
-[32m+[m[32m./scripts/check_lab.sh[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:113: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:114: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:115: trailing whitespace.
-[32m+[m[32m## Evidence and project honesty[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:116: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:117: trailing whitespace.
-[32m+[m[32mThis repository contains instructions, examples, and scripts. It does not claim that the lab has already been executed.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:118: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:119: trailing whitespace.
-[32m+[m[32mAfter completing a task, add your own sanitized screenshots or output under an `evidence/` directory. Update `docs/completion-checklist.md` only after you have tested the task. Never commit passwords, private keys, tokens, or sensitive machine details.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:120: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:121: trailing whitespace.
-[32m+[m[32m## Safety notes[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:122: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:123: trailing whitespace.
-[32m+[m[32m- Do not run disk-formatting commands until you have positively identified the extra virtual disk.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:124: trailing whitespace.
-[32m+[m[32m- Do not experiment on your host computer's real disks.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:125: trailing whitespace.
-[32m+[m[32m- Do not disable SELinux as a shortcut; investigate denials and correct the policy or file context.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:126: trailing whitespace.
-[32m+[m[32m- Restrict NFS exports to the lab subnet.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:127: trailing whitespace.
-[32m+[m[32m- Use disposable test accounts and test data.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:128: trailing whitespace.
-[32m+[m[32m- Review scripts before running them with `sudo`.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:129: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:130: trailing whitespace.
-[32m+[m[32m## Learning references[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:131: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:132: trailing whitespace.
-[32m+[m[32m- Rocky Linux documentation: https://docs.rockylinux.org/[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:133: trailing whitespace.
-[32m+[m[32m- Red Hat Enterprise Linux documentation: https://docs.redhat.com/[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/README.md:134: trailing whitespace.
-[32m+[m[32m- GNU Bash manual: https://www.gnu.org/software/bash/manual/[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/config-examples/auto.master.example:1: trailing whitespace.
-[32m+[m[32m# Example entry for /etc/auto.master.d/nfs.autofs[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/config-examples/auto.master.example:2: trailing whitespace.
-[32m+[m[32m# /mnt/nfs  /etc/auto.nfs  --timeout=60[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/config-examples/exports.example:1: trailing whitespace.
-[32m+[m[32m# Example only. Replace the subnet with your private lab subnet.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/config-examples/exports.example:2: trailing whitespace.
-[32m+[m[32m# /srv/nfs/shared 192.168.56.0/24(rw,sync,root_squash)[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/config-examples/shared.autofs.example:1: trailing whitespace.
-[32m+[m[32m# Example entry for /etc/auto.nfs[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/config-examples/shared.autofs.example:2: trailing whitespace.
-[32m+[m[32m# shared  -fstype=nfs,rw,soft,timeo=30  linux-server01:/srv/nfs/shared[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/diagrams/architecture.mmd:1: trailing whitespace.
-[32m+[m[32mflowchart TB[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/diagrams/architecture.mmd:2: trailing whitespace.
-[32m+[m[32m    Admin[Administrator workstation][m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/diagrams/architecture.mmd:3: trailing whitespace.
-[32m+[m[32m    Client[linux-client01<br/>Rocky Linux 9][m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/diagrams/architecture.mmd:4: trailing whitespace.
-[32m+[m[32m    Server[linux-server01<br/>Rocky Linux 9][m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/diagrams/architecture.mmd:5: trailing whitespace.
-[32m+[m[32m    SSH[SSH administration][m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/diagrams/architecture.mmd:6: trailing whitespace.
-[32m+[m[32m    Storage[(LVM logical volume<br/>XFS mounted at /data)][m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/diagrams/architecture.mmd:7: trailing whitespace.
-[32m+[m[32m    Export[NFS export<br/>/srv/nfs/shared][m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/diagrams/architecture.mmd:8: trailing whitespace.
-[32m+[m[32m    AutoFS[AutoFS mount<br/>/mnt/nfs/shared][m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/diagrams/architecture.mmd:9: trailing whitespace.
-[32m+[m[32m    Security[firewalld + SELinux][m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/diagrams/architecture.mmd:10: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/diagrams/architecture.mmd:11: trailing whitespace.
-[32m+[m[32m    Admin --> SSH --> Server[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/diagrams/architecture.mmd:12: trailing whitespace.
-[32m+[m[32m    Client -->|SSH and network tests| Server[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/diagrams/architecture.mmd:13: trailing whitespace.
-[32m+[m[32m    Server --> Storage[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/diagrams/architecture.mmd:14: trailing whitespace.
-[32m+[m[32m    Server --> Export[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/diagrams/architecture.mmd:15: trailing whitespace.
-[32m+[m[32m    Client -->|NFS request| Export[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/diagrams/architecture.mmd:16: trailing whitespace.
-[32m+[m[32m    Export --> AutoFS[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/diagrams/architecture.mmd:17: trailing whitespace.
-[32m+[m[32m    Security -. protects .- Server[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:1: trailing whitespace.
-[32m+[m[32m# 01 - Lab setup[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:2: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:3: trailing whitespace.
-[32m+[m[32m## Objective[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:4: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:5: trailing whitespace.
-[32m+[m[32mBuild two Rocky Linux 9 virtual machines that can communicate over a private virtual network.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:6: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:7: trailing whitespace.
-[32m+[m[32m## Virtual machines[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:8: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:9: trailing whitespace.
-[32m+[m[32m### Server[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:10: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:11: trailing whitespace.
-[32m+[m[32m- Name: `linux-server01`[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:12: trailing whitespace.
-[32m+[m[32m- OS: Rocky Linux 9[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:13: trailing whitespace.
-[32m+[m[32m- CPU: 2 vCPU[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:14: trailing whitespace.
-[32m+[m[32m- RAM: 2–4 GB[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:15: trailing whitespace.
-[32m+[m[32m- Disk 1: 30 GB (operating system)[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:16: trailing whitespace.
-[32m+[m[32m- Disk 2: 10 GB (lab storage only)[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:17: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:18: trailing whitespace.
-[32m+[m[32m### Client[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:19: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:20: trailing whitespace.
-[32m+[m[32m- Name: `linux-client01`[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:21: trailing whitespace.
-[32m+[m[32m- OS: Rocky Linux 9[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:22: trailing whitespace.
-[32m+[m[32m- CPU: 2 vCPU[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:23: trailing whitespace.
-[32m+[m[32m- RAM: 2 GB[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:24: trailing whitespace.
-[32m+[m[32m- Disk: 20 GB[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:25: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:26: trailing whitespace.
-[32m+[m[32mBoth VMs must be attached to the same private network. NAT can be added separately if internet access is required for package installation.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:27: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:28: trailing whitespace.
-[32m+[m[32m## Initial configuration[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:29: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:30: trailing whitespace.
-[32m+[m[32mOn each machine, check the OS and hostname:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:31: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:32: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:33: trailing whitespace.
-[32m+[m[32mcat /etc/os-release[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:34: trailing whitespace.
-[32m+[m[32mhostnamectl[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:35: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:36: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:37: trailing whitespace.
-[32m+[m[32mSet the hostnames:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:38: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:39: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:40: trailing whitespace.
-[32m+[m[32msudo hostnamectl set-hostname linux-server01[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:41: trailing whitespace.
-[32m+[m[32m# Run on the client instead:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:42: trailing whitespace.
-[32m+[m[32msudo hostnamectl set-hostname linux-client01[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:43: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:44: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:45: trailing whitespace.
-[32m+[m[32mReopen the terminal or log out and back in to see the updated shell prompt.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:46: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:47: trailing whitespace.
-[32m+[m[32mUpdate packages:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:48: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:49: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:50: trailing whitespace.
-[32m+[m[32msudo dnf update -y[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:51: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:52: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:53: trailing whitespace.
-[32m+[m[32mInstall useful administration tools:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:54: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:55: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:56: trailing whitespace.
-[32m+[m[32msudo dnf install -y vim nano bash-completion lsof tree tar gzip \[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:57: trailing whitespace.
-[32m+[m[32m  chrony bind-utils iproute net-tools policycoreutils-python-utils[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:58: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:59: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:60: trailing whitespace.
-[32m+[m[32mEnable time synchronization:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:61: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:62: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:63: trailing whitespace.
-[32m+[m[32msudo systemctl enable --now chronyd[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:64: trailing whitespace.
-[32m+[m[32mtimedatectl[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:65: trailing whitespace.
-[32m+[m[32mchronyc tracking[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:66: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:67: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:68: trailing whitespace.
-[32m+[m[32m## Network verification[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:69: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:70: trailing whitespace.
-[32m+[m[32mFind the interface and assigned address:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:71: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:72: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:73: trailing whitespace.
-[32m+[m[32mip -br address[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:74: trailing whitespace.
-[32m+[m[32mip route[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:75: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:76: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:77: trailing whitespace.
-[32m+[m[32mUse the actual addresses from your environment. Example:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:78: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:79: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:80: trailing whitespace.
-[32m+[m[32mping -c 4 192.168.56.20[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:81: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:82: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:83: trailing whitespace.
-[32m+[m[32mRun the reverse test from the client to the server. If ping fails, inspect the VM network mode, IP address, subnet mask, and firewall before changing anything.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:84: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:85: trailing whitespace.
-[32m+[m[32m## Record the environment[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:86: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:87: trailing whitespace.
-[32m+[m[32mSave the following output in your own lab notes:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:88: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:89: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:90: trailing whitespace.
-[32m+[m[32mhostnamectl[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:91: trailing whitespace.
-[32m+[m[32mcat /etc/os-release[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:92: trailing whitespace.
-[32m+[m[32mip -br address[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:93: trailing whitespace.
-[32m+[m[32mlsblk[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:94: trailing whitespace.
-[32m+[m[32mfree -h[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:95: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:96: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/01-lab-setup.md:97: trailing whitespace.
-[32m+[m[32mDo not publish public IP addresses or sensitive machine information.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:1: trailing whitespace.
-[32m+[m[32m# 02 - Users, groups, sudo, and permissions[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:2: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:3: trailing whitespace.
-[32m+[m[32m## Objective[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:4: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:5: trailing whitespace.
-[32m+[m[32mCreate a small team structure and a shared directory with controlled access.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:6: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:7: trailing whitespace.
-[32m+[m[32m## Create a group and users[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:8: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:9: trailing whitespace.
-[32m+[m[32mOn `linux-server01`:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:10: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:11: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:12: trailing whitespace.
-[32m+[m[32msudo groupadd linuxadmins[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:13: trailing whitespace.
-[32m+[m[32msudo useradd -m -s /bin/bash ahmedlab[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:14: trailing whitespace.
-[32m+[m[32msudo useradd -m -s /bin/bash testuser[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:15: trailing whitespace.
-[32m+[m[32msudo usermod -aG linuxadmins ahmedlab[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:16: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:17: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:18: trailing whitespace.
-[32m+[m[32mSet passwords interactively:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:19: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:20: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:21: trailing whitespace.
-[32m+[m[32msudo passwd ahmedlab[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:22: trailing whitespace.
-[32m+[m[32msudo passwd testuser[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:23: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:24: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:25: trailing whitespace.
-[32m+[m[32mCheck account information:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:26: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:27: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:28: trailing whitespace.
-[32m+[m[32mid ahmedlab[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:29: trailing whitespace.
-[32m+[m[32mid testuser[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:30: trailing whitespace.
-[32m+[m[32mgetent group linuxadmins[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:31: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:32: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:33: trailing whitespace.
-[32m+[m[32m## Configure sudo for the admin group[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:34: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:35: trailing whitespace.
-[32m+[m[32mUse `visudo` so syntax is checked:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:36: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:37: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:38: trailing whitespace.
-[32m+[m[32msudo visudo -f /etc/sudoers.d/linuxadmins[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:39: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:40: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:41: trailing whitespace.
-[32m+[m[32mAdd this line:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:42: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:43: trailing whitespace.
-[32m+[m[32m```text[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:44: trailing whitespace.
-[32m+[m[32m%linuxadmins ALL=(ALL) ALL[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:45: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:46: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:47: trailing whitespace.
-[32m+[m[32mSet the correct permissions:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:48: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:49: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:50: trailing whitespace.
-[32m+[m[32msudo chmod 0440 /etc/sudoers.d/linuxadmins[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:51: trailing whitespace.
-[32m+[m[32msudo visudo -c[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:52: trailing whitespace.
-[32m+[m[32msudo -l -U ahmedlab[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:53: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:54: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:55: trailing whitespace.
-[32m+[m[32mOnly grant administrative access to accounts that need it.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:56: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:57: trailing whitespace.
-[32m+[m[32m## Create a shared directory[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:58: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:59: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:60: trailing whitespace.
-[32m+[m[32msudo mkdir -p /srv/team[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:61: trailing whitespace.
-[32m+[m[32msudo chown root:linuxadmins /srv/team[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:62: trailing whitespace.
-[32m+[m[32msudo chmod 2770 /srv/team[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:63: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:64: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:65: trailing whitespace.
-[32m+[m[32mThe `2` in `2770` sets the setgid bit. New files and directories inherit the directory's group.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:66: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:67: trailing whitespace.
-[32m+[m[32mTest as a member of `linuxadmins`:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:68: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:69: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:70: trailing whitespace.
-[32m+[m[32msudo -u ahmedlab touch /srv/team/admin-note.txt[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:71: trailing whitespace.
-[32m+[m[32mls -ld /srv/team[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:72: trailing whitespace.
-[32m+[m[32mls -l /srv/team[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:73: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:74: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:75: trailing whitespace.
-[32m+[m[32m## ACL practice[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:76: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:77: trailing whitespace.
-[32m+[m[32mInstall ACL tools if needed:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:78: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:79: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:80: trailing whitespace.
-[32m+[m[32msudo dnf install -y acl[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:81: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:82: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:83: trailing whitespace.
-[32m+[m[32mGive `testuser` read and execute access without changing the owning group:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:84: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:85: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:86: trailing whitespace.
-[32m+[m[32msudo setfacl -m u:testuser:rx /srv/team[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:87: trailing whitespace.
-[32m+[m[32mgetfacl /srv/team[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:88: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:89: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:90: trailing whitespace.
-[32m+[m[32mRemove that ACL entry after testing:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:91: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:92: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:93: trailing whitespace.
-[32m+[m[32msudo setfacl -x u:testuser /srv/team[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:94: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:95: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:96: trailing whitespace.
-[32m+[m[32m## Verification checklist[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:97: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:98: trailing whitespace.
-[32m+[m[32m- `id` shows the expected supplementary group.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:99: trailing whitespace.
-[32m+[m[32m- `visudo -c` reports valid syntax.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:100: trailing whitespace.
-[32m+[m[32m- The admin user receives the expected sudo permissions.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:101: trailing whitespace.
-[32m+[m[32m- The shared directory has the expected owner, group, and mode.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/02-users-permissions.md:102: trailing whitespace.
-[32m+[m[32m- A user outside the group cannot write to the directory.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:1: trailing whitespace.
-[32m+[m[32m# 03 - Storage, LVM, XFS, and persistent mounts[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:2: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:3: trailing whitespace.
-[32m+[m[32m## Objective[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:4: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:5: trailing whitespace.
-[32m+[m[32mUse the server's additional virtual disk to create an LVM logical volume and mount it persistently at `/data`.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:6: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:7: trailing whitespace.
-[32m+[m[32m> WARNING: Disk commands can destroy data. Perform this only in the disposable VM. Never assume the extra disk is `/dev/sdb`; identify it first.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:8: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:9: trailing whitespace.
-[32m+[m[32m## Identify the extra disk[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:10: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:11: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:12: trailing whitespace.
-[32m+[m[32mlsblk -o NAME,SIZE,TYPE,FSTYPE,MOUNTPOINTS[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:13: trailing whitespace.
-[32m+[m[32msudo fdisk -l[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:14: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:15: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:16: trailing whitespace.
-[32m+[m[32mCompare the output with the VM disk sizes. In this example only, the extra disk is `/dev/sdb`. Replace it if your output shows a different device.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:17: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:18: trailing whitespace.
-[32m+[m[32m## Create an LVM physical volume and volume group[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:19: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:20: trailing whitespace.
-[32m+[m[32mThe following example uses the entire extra disk:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:21: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:22: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:23: trailing whitespace.
-[32m+[m[32msudo pvcreate /dev/sdb[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:24: trailing whitespace.
-[32m+[m[32msudo vgcreate vg_data /dev/sdb[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:25: trailing whitespace.
-[32m+[m[32msudo lvcreate -n lv_shared -L 6G vg_data[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:26: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:27: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:28: trailing whitespace.
-[32m+[m[32mVerify:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:29: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:30: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:31: trailing whitespace.
-[32m+[m[32msudo pvs[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:32: trailing whitespace.
-[32m+[m[32msudo vgs[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:33: trailing whitespace.
-[32m+[m[32msudo lvs[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:34: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:35: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:36: trailing whitespace.
-[32m+[m[32m## Create an XFS filesystem[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:37: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:38: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:39: trailing whitespace.
-[32m+[m[32msudo mkfs.xfs /dev/vg_data/lv_shared[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:40: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:41: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:42: trailing whitespace.
-[32m+[m[32mThis formats the logical volume. Confirm the target device carefully before running it.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:43: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:44: trailing whitespace.
-[32m+[m[32m## Mount the filesystem[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:45: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:46: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:47: trailing whitespace.
-[32m+[m[32msudo mkdir -p /data[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:48: trailing whitespace.
-[32m+[m[32msudo mount /dev/vg_data/lv_shared /data[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:49: trailing whitespace.
-[32m+[m[32mfindmnt /data[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:50: trailing whitespace.
-[32m+[m[32mdf -hT /data[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:51: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:52: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:53: trailing whitespace.
-[32m+[m[32m## Configure persistent mounting[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:54: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:55: trailing whitespace.
-[32m+[m[32mGet the filesystem UUID:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:56: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:57: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:58: trailing whitespace.
-[32m+[m[32msudo blkid /dev/vg_data/lv_shared[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:59: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:60: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:61: trailing whitespace.
-[32m+[m[32mBack up `/etc/fstab`:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:62: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:63: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:64: trailing whitespace.
-[32m+[m[32msudo cp -a /etc/fstab /etc/fstab.bak.$(date +%F)[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:65: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:66: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:67: trailing whitespace.
-[32m+[m[32mAdd an entry using the UUID returned on your own VM:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:68: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:69: trailing whitespace.
-[32m+[m[32m```text[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:70: trailing whitespace.
-[32m+[m[32mUUID=<your-filesystem-uuid>  /data  xfs  defaults  0  0[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:71: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:72: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:73: trailing whitespace.
-[32m+[m[32mTest the file before rebooting:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:74: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:75: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:76: trailing whitespace.
-[32m+[m[32msudo umount /data[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:77: trailing whitespace.
-[32m+[m[32msudo mount -a[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:78: trailing whitespace.
-[32m+[m[32mfindmnt /data[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:79: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:80: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:81: trailing whitespace.
-[32m+[m[32mIf `mount -a` reports an error, fix `/etc/fstab` before rebooting.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:82: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:83: trailing whitespace.
-[32m+[m[32m## LVM extension practice (optional)[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:84: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:85: trailing whitespace.
-[32m+[m[32mIf the volume group has free space, extend the logical volume:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:86: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:87: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:88: trailing whitespace.
-[32m+[m[32msudo lvextend -L +1G /dev/vg_data/lv_shared[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:89: trailing whitespace.
-[32m+[m[32msudo xfs_growfs /data[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:90: trailing whitespace.
-[32m+[m[32mdf -hT /data[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:91: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:92: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:93: trailing whitespace.
-[32m+[m[32mXFS can grow while mounted, but it cannot be shrunk with the normal XFS tools.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:94: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:95: trailing whitespace.
-[32m+[m[32m## Verification[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:96: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:97: trailing whitespace.
-[32m+[m[32mCapture your own output from:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:98: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:99: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:100: trailing whitespace.
-[32m+[m[32mlsblk[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:101: trailing whitespace.
-[32m+[m[32msudo pvs[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:102: trailing whitespace.
-[32m+[m[32msudo vgs[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:103: trailing whitespace.
-[32m+[m[32msudo lvs[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:104: trailing whitespace.
-[32m+[m[32mfindmnt /data[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:105: trailing whitespace.
-[32m+[m[32mdf -hT /data[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/03-storage-lvm.md:106: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:1: trailing whitespace.
-[32m+[m[32m# 04 - Networking and SSH[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:2: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:3: trailing whitespace.
-[32m+[m[32m## Objective[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:4: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:5: trailing whitespace.
-[32m+[m[32mVerify connectivity and administer the server remotely from the client.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:6: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:7: trailing whitespace.
-[32m+[m[32m## Inspect network configuration[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:8: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:9: trailing whitespace.
-[32m+[m[32mOn both machines:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:10: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:11: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:12: trailing whitespace.
-[32m+[m[32mip -br link[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:13: trailing whitespace.
-[32m+[m[32mip -br address[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:14: trailing whitespace.
-[32m+[m[32mip route[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:15: trailing whitespace.
-[32m+[m[32mnmcli device status[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:16: trailing whitespace.
-[32m+[m[32mnmcli connection show[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:17: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:18: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:19: trailing whitespace.
-[32m+[m[32mCheck reachability using the other VM's actual IP:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:20: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:21: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:22: trailing whitespace.
-[32m+[m[32mping -c 4 <peer-ip-address>[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:23: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:24: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:25: trailing whitespace.
-[32m+[m[32mCheck name resolution. For a small isolated lab, `/etc/hosts` can be used:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:26: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:27: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:28: trailing whitespace.
-[32m+[m[32msudoedit /etc/hosts[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:29: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:30: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:31: trailing whitespace.
-[32m+[m[32mExample entries (replace with your actual addresses):[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:32: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:33: trailing whitespace.
-[32m+[m[32m```text[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:34: trailing whitespace.
-[32m+[m[32m192.168.56.10 linux-server01[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:35: trailing whitespace.
-[32m+[m[32m192.168.56.20 linux-client01[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:36: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:37: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:38: trailing whitespace.
-[32m+[m[32mTest:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:39: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:40: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:41: trailing whitespace.
-[32m+[m[32mgetent hosts linux-server01[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:42: trailing whitespace.
-[32m+[m[32mgetent hosts linux-client01[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:43: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:44: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:45: trailing whitespace.
-[32m+[m[32m## Configure SSH server[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:46: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:47: trailing whitespace.
-[32m+[m[32mOn the server:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:48: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:49: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:50: trailing whitespace.
-[32m+[m[32msudo dnf install -y openssh-server[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:51: trailing whitespace.
-[32m+[m[32msudo systemctl enable --now sshd[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:52: trailing whitespace.
-[32m+[m[32msudo systemctl status sshd[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:53: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:54: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:55: trailing whitespace.
-[32m+[m[32mIf firewalld is active, allow the SSH service:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:56: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:57: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:58: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --get-active-zones[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:59: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --add-service=ssh --permanent[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:60: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --reload[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:61: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --list-services[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:62: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:63: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:64: trailing whitespace.
-[32m+[m[32mFrom the client:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:65: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:66: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:67: trailing whitespace.
-[32m+[m[32mssh ahmedlab@linux-server01[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:68: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:69: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:70: trailing whitespace.
-[32m+[m[32mUse the username and hostname configured in your own lab.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:71: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:72: trailing whitespace.
-[32m+[m[32m## SSH key authentication (optional)[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:73: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:74: trailing whitespace.
-[32m+[m[32mOn the client, as the account that will connect:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:75: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:76: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:77: trailing whitespace.
-[32m+[m[32mssh-keygen -t ed25519[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:78: trailing whitespace.
-[32m+[m[32mssh-copy-id ahmedlab@linux-server01[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:79: trailing whitespace.
-[32m+[m[32mssh ahmedlab@linux-server01[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:80: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:81: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:82: trailing whitespace.
-[32m+[m[32mDo not upload private keys to GitHub. Keep private key files on your own machine.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:83: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:84: trailing whitespace.
-[32m+[m[32m## Troubleshooting[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:85: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:86: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:87: trailing whitespace.
-[32m+[m[32msystemctl status sshd[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:88: trailing whitespace.
-[32m+[m[32msudo journalctl -u sshd --since "15 minutes ago"[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:89: trailing whitespace.
-[32m+[m[32msudo ss -tulpn | grep ':22'[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:90: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --list-all[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:91: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:92: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/04-networking-ssh.md:93: trailing whitespace.
-[32m+[m[32mCheck the IP, route, DNS/hosts entry, service state, and firewall rule before editing SSH configuration.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:1: trailing whitespace.
-[32m+[m[32m# 05 - systemd, firewalld, and SELinux[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:2: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:3: trailing whitespace.
-[32m+[m[32m## Objective[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:4: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:5: trailing whitespace.
-[32m+[m[32mManage a service and apply host-level security without disabling SELinux.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:6: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:7: trailing whitespace.
-[32m+[m[32m## systemd service practice[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:8: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:9: trailing whitespace.
-[32m+[m[32mInspect the SSH service:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:10: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:11: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:12: trailing whitespace.
-[32m+[m[32msystemctl status sshd[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:13: trailing whitespace.
-[32m+[m[32msystemctl is-enabled sshd[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:14: trailing whitespace.
-[32m+[m[32msystemctl is-active sshd[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:15: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:16: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:17: trailing whitespace.
-[32m+[m[32mView recent service logs:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:18: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:19: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:20: trailing whitespace.
-[32m+[m[32msudo journalctl -u sshd --since "30 minutes ago"[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:21: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:22: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:23: trailing whitespace.
-[32m+[m[32mUseful service operations:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:24: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:25: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:26: trailing whitespace.
-[32m+[m[32msudo systemctl start sshd[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:27: trailing whitespace.
-[32m+[m[32msudo systemctl stop sshd[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:28: trailing whitespace.
-[32m+[m[32msudo systemctl restart sshd[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:29: trailing whitespace.
-[32m+[m[32msudo systemctl enable sshd[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:30: trailing whitespace.
-[32m+[m[32msudo systemctl disable sshd[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:31: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:32: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:33: trailing whitespace.
-[32m+[m[32mDo not stop SSH while relying on it for remote access.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:34: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:35: trailing whitespace.
-[32m+[m[32m## firewalld[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:36: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:37: trailing whitespace.
-[32m+[m[32mCheck the service and active zone:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:38: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:39: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:40: trailing whitespace.
-[32m+[m[32msudo systemctl enable --now firewalld[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:41: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --state[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:42: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --get-active-zones[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:43: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --list-all[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:44: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:45: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:46: trailing whitespace.
-[32m+[m[32mAllow SSH permanently:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:47: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:48: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:49: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --add-service=ssh --permanent[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:50: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --reload[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:51: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --list-services[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:52: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:53: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:54: trailing whitespace.
-[32m+[m[32mOnly add services needed for the lab. The NFS section documents the additional NFS-related rules.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:55: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:56: trailing whitespace.
-[32m+[m[32m## SELinux[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:57: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:58: trailing whitespace.
-[32m+[m[32mCheck current mode:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:59: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:60: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:61: trailing whitespace.
-[32m+[m[32mgetenforce[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:62: trailing whitespace.
-[32m+[m[32msestatus[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:63: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:64: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:65: trailing whitespace.
-[32m+[m[32mThe expected secure state for this lab is `Enforcing`.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:66: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:67: trailing whitespace.
-[32m+[m[32mInspect labels:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:68: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:69: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:70: trailing whitespace.
-[32m+[m[32mls -Zd /srv /data[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:71: trailing whitespace.
-[32m+[m[32mls -Z /etc/ssh/sshd_config[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:72: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:73: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:74: trailing whitespace.
-[32m+[m[32mRestore default labels if a file or directory has an incorrect default context:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:75: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:76: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:77: trailing whitespace.
-[32m+[m[32msudo restorecon -Rv /srv[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:78: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:79: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:80: trailing whitespace.
-[32m+[m[32mFor a custom path, first inspect the existing policy and context. Do not blindly apply an SELinux boolean or custom label. If you need a persistent custom file context, document the reason and use `semanage fcontext` followed by `restorecon`.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:81: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:82: trailing whitespace.
-[32m+[m[32mUseful investigation commands:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:83: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:84: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:85: trailing whitespace.
-[32m+[m[32msudo ausearch -m AVC -ts recent[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:86: trailing whitespace.
-[32m+[m[32msudo journalctl -t setroubleshoot --since "30 minutes ago"[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:87: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:88: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:89: trailing whitespace.
-[32m+[m[32m## Verification[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:90: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:91: trailing whitespace.
-[32m+[m[32m- `systemctl is-active firewalld` reports `active`.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:92: trailing whitespace.
-[32m+[m[32m- SSH is reachable from the client.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:93: trailing whitespace.
-[32m+[m[32m- The firewall only allows services required by the lab.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:94: trailing whitespace.
-[32m+[m[32m- SELinux remains enforcing.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/05-services-security.md:95: trailing whitespace.
-[32m+[m[32m- Any SELinux issue is investigated and documented rather than bypassed.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:1: trailing whitespace.
-[32m+[m[32m# 06 - NFS and AutoFS[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:2: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:3: trailing whitespace.
-[32m+[m[32m## Objective[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:4: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:5: trailing whitespace.
-[32m+[m[32mExport a directory from the server and mount it on demand from the client.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:6: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:7: trailing whitespace.
-[32m+[m[32mUse the actual server address and restrict access to the private lab subnet.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:8: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:9: trailing whitespace.
-[32m+[m[32m## Server configuration[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:10: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:11: trailing whitespace.
-[32m+[m[32mInstall NFS utilities:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:12: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:13: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:14: trailing whitespace.
-[32m+[m[32msudo dnf install -y nfs-utils[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:15: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:16: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:17: trailing whitespace.
-[32m+[m[32mCreate a test export directory:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:18: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:19: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:20: trailing whitespace.
-[32m+[m[32msudo mkdir -p /srv/nfs/shared[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:21: trailing whitespace.
-[32m+[m[32msudo groupadd nfsusers[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:22: trailing whitespace.
-[32m+[m[32msudo chown root:nfsusers /srv/nfs/shared[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:23: trailing whitespace.
-[32m+[m[32msudo chmod 2770 /srv/nfs/shared[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:24: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:25: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:26: trailing whitespace.
-[32m+[m[32mEdit `/etc/exports`:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:27: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:28: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:29: trailing whitespace.
-[32m+[m[32msudoedit /etc/exports[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:30: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:31: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:32: trailing whitespace.
-[32m+[m[32mExample only; replace the subnet with your private lab subnet:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:33: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:34: trailing whitespace.
-[32m+[m[32m```text[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:35: trailing whitespace.
-[32m+[m[32m/srv/nfs/shared 192.168.56.0/24(rw,sync,root_squash)[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:36: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:37: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:38: trailing whitespace.
-[32m+[m[32mApply and inspect exports:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:39: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:40: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:41: trailing whitespace.
-[32m+[m[32msudo exportfs -rav[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:42: trailing whitespace.
-[32m+[m[32msudo exportfs -v[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:43: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:44: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:45: trailing whitespace.
-[32m+[m[32mStart the NFS service:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:46: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:47: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:48: trailing whitespace.
-[32m+[m[32msudo systemctl enable --now nfs-server[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:49: trailing whitespace.
-[32m+[m[32msudo systemctl status nfs-server[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:50: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:51: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:52: trailing whitespace.
-[32m+[m[32mFor a firewalld-managed server, add the NFS service in the active zone:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:53: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:54: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:55: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --add-service=nfs --permanent[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:56: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --add-service=mountd --permanent[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:57: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --add-service=rpc-bind --permanent[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:58: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --reload[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:59: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --list-services[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:60: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:61: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:62: trailing whitespace.
-[32m+[m[32m## Client: test a temporary mount first[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:63: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:64: trailing whitespace.
-[32m+[m[32mInstall utilities:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:65: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:66: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:67: trailing whitespace.
-[32m+[m[32msudo dnf install -y nfs-utils[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:68: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:69: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:70: trailing whitespace.
-[32m+[m[32mDiscover exports:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:71: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:72: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:73: trailing whitespace.
-[32m+[m[32mshowmount -e linux-server01[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:74: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:75: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:76: trailing whitespace.
-[32m+[m[32mCreate a mount point and mount manually:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:77: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:78: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:79: trailing whitespace.
-[32m+[m[32msudo mkdir -p /mnt/nfs-test[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:80: trailing whitespace.
-[32m+[m[32msudo mount -t nfs linux-server01:/srv/nfs/shared /mnt/nfs-test[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:81: trailing whitespace.
-[32m+[m[32mfindmnt /mnt/nfs-test[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:82: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:83: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:84: trailing whitespace.
-[32m+[m[32mTest access using an account that has appropriate permissions:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:85: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:86: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:87: trailing whitespace.
-[32m+[m[32mtouch /mnt/nfs-test/client-test.txt[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:88: trailing whitespace.
-[32m+[m[32mls -l /mnt/nfs-test[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:89: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:90: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:91: trailing whitespace.
-[32m+[m[32mUnmount after the manual test:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:92: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:93: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:94: trailing whitespace.
-[32m+[m[32msudo umount /mnt/nfs-test[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:95: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:96: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:97: trailing whitespace.
-[32m+[m[32mIf access is denied, check numeric user/group IDs and directory permissions on both machines. NFS commonly relies on matching UID/GID values.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:98: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:99: trailing whitespace.
-[32m+[m[32m## Configure AutoFS on the client[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:100: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:101: trailing whitespace.
-[32m+[m[32mInstall and enable AutoFS:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:102: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:103: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:104: trailing whitespace.
-[32m+[m[32msudo dnf install -y autofs[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:105: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:106: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:107: trailing whitespace.
-[32m+[m[32mCreate the mount parent:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:108: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:109: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:110: trailing whitespace.
-[32m+[m[32msudo mkdir -p /- /mnt/nfs[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:111: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:112: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:113: trailing whitespace.
-[32m+[m[32mEdit `/etc/auto.master.d/nfs.autofs`:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:114: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:115: trailing whitespace.
-[32m+[m[32m```text[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:116: trailing whitespace.
-[32m+[m[32m/mnt/nfs  /etc/auto.nfs  --timeout=60[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:117: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:118: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:119: trailing whitespace.
-[32m+[m[32mCreate `/etc/auto.nfs`:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:120: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:121: trailing whitespace.
-[32m+[m[32m```text[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:122: trailing whitespace.
-[32m+[m[32mshared  -fstype=nfs,rw,soft,timeo=30  linux-server01:/srv/nfs/shared[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:123: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:124: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:125: trailing whitespace.
-[32m+[m[32mStart AutoFS:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:126: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:127: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:128: trailing whitespace.
-[32m+[m[32msudo systemctl enable --now autofs[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:129: trailing whitespace.
-[32m+[m[32msudo systemctl restart autofs[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:130: trailing whitespace.
-[32m+[m[32msystemctl status autofs[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:131: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:132: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:133: trailing whitespace.
-[32m+[m[32mTrigger the mount by accessing the path:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:134: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:135: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:136: trailing whitespace.
-[32m+[m[32mls -la /mnt/nfs/shared[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:137: trailing whitespace.
-[32m+[m[32mfindmnt /mnt/nfs/shared[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:138: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:139: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:140: trailing whitespace.
-[32m+[m[32mAutoFS mounts the share when the path is accessed and can unmount it after the configured idle timeout.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:141: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:142: trailing whitespace.
-[32m+[m[32m## Verification[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:143: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:144: trailing whitespace.
-[32m+[m[32m- The server lists the export with `exportfs -v`.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:145: trailing whitespace.
-[32m+[m[32m- The client can discover the export.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:146: trailing whitespace.
-[32m+[m[32m- A manual mount works before AutoFS is configured.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:147: trailing whitespace.
-[32m+[m[32m- AutoFS mounts the share when `/mnt/nfs/shared` is accessed.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/06-nfs-autofs.md:148: trailing whitespace.
-[32m+[m[32m- Access permissions behave as expected.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:1: trailing whitespace.
-[32m+[m[32m# 07 - Bash automation[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:2: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:3: trailing whitespace.
-[32m+[m[32m## Objective[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:4: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:5: trailing whitespace.
-[32m+[m[32mUse small scripts to make repeated administration tasks more consistent.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:6: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:7: trailing whitespace.
-[32m+[m[32mAll scripts in `scripts/` are intentionally simple and should be reviewed before use.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:8: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:9: trailing whitespace.
-[32m+[m[32m## 1. System report[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:10: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:11: trailing whitespace.
-[32m+[m[32mRun:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:12: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:13: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:14: trailing whitespace.
-[32m+[m[32mchmod +x scripts/system_report.sh[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:15: trailing whitespace.
-[32m+[m[32m./scripts/system_report.sh[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:16: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:17: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:18: trailing whitespace.
-[32m+[m[32mThe report displays hostname, OS release, uptime, IP addresses, disks, filesystems, failed systemd units, SELinux mode, and firewalld state.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:19: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:20: trailing whitespace.
-[32m+[m[32m## 2. Create test users from a file[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:21: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:22: trailing whitespace.
-[32m+[m[32mReview `sample-data/users-to-create.txt` first. It contains disposable sample account names.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:23: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:24: trailing whitespace.
-[32m+[m[32mRun:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:25: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:26: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:27: trailing whitespace.
-[32m+[m[32msudo ./scripts/create_users.sh sample-data/users-to-create.txt[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:28: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:29: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:30: trailing whitespace.
-[32m+[m[32mVerify:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:31: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:32: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:33: trailing whitespace.
-[32m+[m[32mid labuser1[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:34: trailing whitespace.
-[32m+[m[32mid labuser2[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:35: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:36: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:37: trailing whitespace.
-[32m+[m[32mThe script does not set passwords. Set them interactively only if you need to log in as those test users:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:38: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:39: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:40: trailing whitespace.
-[32m+[m[32msudo passwd labuser1[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:41: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:42: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:43: trailing whitespace.
-[32m+[m[32mRemove test accounts after the lab if they are no longer needed:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:44: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:45: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:46: trailing whitespace.
-[32m+[m[32msudo userdel -r labuser1[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:47: trailing whitespace.
-[32m+[m[32msudo userdel -r labuser2[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:48: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:49: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:50: trailing whitespace.
-[32m+[m[32m## 3. Back up a test directory[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:51: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:52: trailing whitespace.
-[32m+[m[32mCreate sample data:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:53: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:54: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:55: trailing whitespace.
-[32m+[m[32mmkdir -p ~/backup-demo/source ~/backup-demo/archives[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:56: trailing whitespace.
-[32m+[m[32mecho "First backup test" > ~/backup-demo/source/readme.txt[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:57: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:58: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:59: trailing whitespace.
-[32m+[m[32mRun:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:60: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:61: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:62: trailing whitespace.
-[32m+[m[32msudo ./scripts/backup_directory.sh "$HOME/backup-demo/source" "$HOME/backup-demo/archives"[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:63: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:64: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:65: trailing whitespace.
-[32m+[m[32mList the archive:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:66: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:67: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:68: trailing whitespace.
-[32m+[m[32mls -lh ~/backup-demo/archives[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:69: trailing whitespace.
-[32m+[m[32mtar -tzf ~/backup-demo/archives/source-*.tar.gz[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:70: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:71: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:72: trailing whitespace.
-[32m+[m[32mFor a restore test, extract the archive into a separate temporary directory:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:73: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:74: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:75: trailing whitespace.
-[32m+[m[32mmkdir -p ~/backup-demo/restore-test[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:76: trailing whitespace.
-[32m+[m[32mtar -xzf ~/backup-demo/archives/source-*.tar.gz -C ~/backup-demo/restore-test[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:77: trailing whitespace.
-[32m+[m[32mfind ~/backup-demo/restore-test -type f -ls[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:78: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:79: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:80: trailing whitespace.
-[32m+[m[32mDo not test backup scripts against important production data.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:81: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:82: trailing whitespace.
-[32m+[m[32m## 4. Schedule a task with cron (optional)[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:83: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:84: trailing whitespace.
-[32m+[m[32mEdit the current user's crontab:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:85: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:86: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:87: trailing whitespace.
-[32m+[m[32mcrontab -e[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:88: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:89: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:90: trailing whitespace.
-[32m+[m[32mExample: run a report every day at 08:00 and append output to a log:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:91: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:92: trailing whitespace.
-[32m+[m[32m```text[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:93: trailing whitespace.
-[32m+[m[32m0 8 * * * /absolute/path/to/scripts/system_report.sh >> /absolute/path/to/system-report.log 2>&1[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:94: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:95: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/07-bash-automation.md:96: trailing whitespace.
-[32m+[m[32mUse absolute paths. Verify the cron service and the user's crontab. Remove the test entry after validation if it is no longer needed.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:1: trailing whitespace.
-[32m+[m[32m# 08 - Troubleshooting guide[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:2: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:3: trailing whitespace.
-[32m+[m[32mUse a consistent process instead of changing several settings at once.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:4: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:5: trailing whitespace.
-[32m+[m[32m## General method[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:6: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:7: trailing whitespace.
-[32m+[m[32m1. Describe the expected behaviour.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:8: trailing whitespace.
-[32m+[m[32m2. Capture the exact error message.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:9: trailing whitespace.
-[32m+[m[32m3. Check service status and recent logs.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:10: trailing whitespace.
-[32m+[m[32m4. Check network, permissions, storage, and security controls as relevant.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:11: trailing whitespace.
-[32m+[m[32m5. Make one change at a time.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:12: trailing whitespace.
-[32m+[m[32m6. Repeat the original test.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:13: trailing whitespace.
-[32m+[m[32m7. Record the cause, fix, and verification.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:14: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:15: trailing whitespace.
-[32m+[m[32m## Useful commands[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:16: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:17: trailing whitespace.
-[32m+[m[32m### Service does not start[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:18: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:19: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:20: trailing whitespace.
-[32m+[m[32msystemctl status <service>[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:21: trailing whitespace.
-[32m+[m[32msudo journalctl -u <service> -b --no-pager[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:22: trailing whitespace.
-[32m+[m[32msystemctl is-enabled <service>[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:23: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:24: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:25: trailing whitespace.
-[32m+[m[32m### Disk or mount problem[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:26: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:27: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:28: trailing whitespace.
-[32m+[m[32mlsblk -f[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:29: trailing whitespace.
-[32m+[m[32mfindmnt[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:30: trailing whitespace.
-[32m+[m[32mdf -hT[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:31: trailing whitespace.
-[32m+[m[32msudo blkid[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:32: trailing whitespace.
-[32m+[m[32msudo mount -av[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:33: trailing whitespace.
-[32m+[m[32msudo journalctl -b | grep -i mount[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:34: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:35: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:36: trailing whitespace.
-[32m+[m[32m### Network problem[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:37: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:38: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:39: trailing whitespace.
-[32m+[m[32mip -br address[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:40: trailing whitespace.
-[32m+[m[32mip route[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:41: trailing whitespace.
-[32m+[m[32mgetent hosts <hostname>[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:42: trailing whitespace.
-[32m+[m[32mping -c 4 <address>[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:43: trailing whitespace.
-[32m+[m[32mss -tulpn[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:44: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:45: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:46: trailing whitespace.
-[32m+[m[32m### Firewall problem[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:47: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:48: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:49: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --get-active-zones[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:50: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --list-all[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:51: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --list-services[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:52: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:53: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:54: trailing whitespace.
-[32m+[m[32m### SELinux denial[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:55: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:56: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:57: trailing whitespace.
-[32m+[m[32mgetenforce[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:58: trailing whitespace.
-[32m+[m[32msudo ausearch -m AVC -ts recent[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:59: trailing whitespace.
-[32m+[m[32mls -Z <path>[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:60: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:61: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:62: trailing whitespace.
-[32m+[m[32mDo not disable SELinux or stop the firewall simply to make a test pass. Identify the specific control blocking the operation and make the smallest justified change.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:63: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:64: trailing whitespace.
-[32m+[m[32m## Incident record[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:65: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/08-troubleshooting.md:66: trailing whitespace.
-[32m+[m[32mUse `troubleshooting-log.md` to record real issues encountered in your own lab.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:1: trailing whitespace.
-[32m+[m[32m# 09 - Final validation[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:2: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:3: trailing whitespace.
-[32m+[m[32mRun these checks after completing the lab. Save your own output in the evidence folder.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:4: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:5: trailing whitespace.
-[32m+[m[32m## Host and OS[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:6: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:7: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:8: trailing whitespace.
-[32m+[m[32mhostnamectl[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:9: trailing whitespace.
-[32m+[m[32mcat /etc/os-release[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:10: trailing whitespace.
-[32m+[m[32muptime[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:11: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:12: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:13: trailing whitespace.
-[32m+[m[32m## Users and permissions[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:14: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:15: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:16: trailing whitespace.
-[32m+[m[32mid ahmedlab[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:17: trailing whitespace.
-[32m+[m[32mgetent group linuxadmins[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:18: trailing whitespace.
-[32m+[m[32msudo visudo -c[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:19: trailing whitespace.
-[32m+[m[32mls -ld /srv/team[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:20: trailing whitespace.
-[32m+[m[32mgetfacl /srv/team[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:21: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:22: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:23: trailing whitespace.
-[32m+[m[32m## Storage[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:24: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:25: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:26: trailing whitespace.
-[32m+[m[32mlsblk -f[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:27: trailing whitespace.
-[32m+[m[32msudo pvs[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:28: trailing whitespace.
-[32m+[m[32msudo vgs[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:29: trailing whitespace.
-[32m+[m[32msudo lvs[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:30: trailing whitespace.
-[32m+[m[32mfindmnt /data[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:31: trailing whitespace.
-[32m+[m[32mdf -hT[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:32: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:33: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:34: trailing whitespace.
-[32m+[m[32m## Network and SSH[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:35: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:36: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:37: trailing whitespace.
-[32m+[m[32mip -br address[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:38: trailing whitespace.
-[32m+[m[32mip route[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:39: trailing whitespace.
-[32m+[m[32mgetent hosts linux-server01[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:40: trailing whitespace.
-[32m+[m[32msystemctl is-active sshd[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:41: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:42: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:43: trailing whitespace.
-[32m+[m[32mFrom the client, connect to the server and verify that authentication works.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:44: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:45: trailing whitespace.
-[32m+[m[32m## Security[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:46: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:47: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:48: trailing whitespace.
-[32m+[m[32mgetenforce[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:49: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --state[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:50: trailing whitespace.
-[32m+[m[32msudo firewall-cmd --list-all[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:51: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:52: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:53: trailing whitespace.
-[32m+[m[32m## NFS and AutoFS[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:54: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:55: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:56: trailing whitespace.
-[32m+[m[32m# On the server[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:57: trailing whitespace.
-[32m+[m[32msudo exportfs -v[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:58: trailing whitespace.
-[32m+[m[32msystemctl is-active nfs-server[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:59: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:60: trailing whitespace.
-[32m+[m[32m# On the client[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:61: trailing whitespace.
-[32m+[m[32msystemctl is-active autofs[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:62: trailing whitespace.
-[32m+[m[32mls -la /mnt/nfs/shared[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:63: trailing whitespace.
-[32m+[m[32mfindmnt /mnt/nfs/shared[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:64: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:65: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:66: trailing whitespace.
-[32m+[m[32m## Reboot test[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:67: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:68: trailing whitespace.
-[32m+[m[32mReboot each VM when you have console access. Confirm:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:69: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:70: trailing whitespace.
-[32m+[m[32m- The hostname is correct.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:71: trailing whitespace.
-[32m+[m[32m- The network is available.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:72: trailing whitespace.
-[32m+[m[32m- The intended services start.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:73: trailing whitespace.
-[32m+[m[32m- `/data` is mounted.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:74: trailing whitespace.
-[32m+[m[32m- AutoFS works when the NFS path is accessed.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:75: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:76: trailing whitespace.
-[32m+[m[32m## Completion rule[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:77: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/09-validation.md:78: trailing whitespace.
-[32m+[m[32mOnly mark a section as completed when the relevant command checks pass and the actual expected behaviour has been tested.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:1: trailing whitespace.
-[32m+[m[32m# Completion checklist[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:2: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:3: trailing whitespace.
-[32m+[m[32mUpdate the status only after completing and testing the task on your own virtual machines.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:4: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:5: trailing whitespace.
-[32m+[m[32m| Task | Status | Evidence link / note |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:6: trailing whitespace.
-[32m+[m[32m|---|---|---|[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:7: trailing whitespace.
-[32m+[m[32m| Install both Rocky Linux VMs | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:8: trailing whitespace.
-[32m+[m[32m| Configure hostnames | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:9: trailing whitespace.
-[32m+[m[32m| Verify network connectivity | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:10: trailing whitespace.
-[32m+[m[32m| Create users and groups | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:11: trailing whitespace.
-[32m+[m[32m| Configure sudo access | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:12: trailing whitespace.
-[32m+[m[32m| Configure permissions and ACLs | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:13: trailing whitespace.
-[32m+[m[32m| Create LVM and XFS filesystem | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:14: trailing whitespace.
-[32m+[m[32m| Configure persistent mount | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:15: trailing whitespace.
-[32m+[m[32m| Configure SSH access | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:16: trailing whitespace.
-[32m+[m[32m| Manage systemd services | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:17: trailing whitespace.
-[32m+[m[32m| Configure firewalld | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:18: trailing whitespace.
-[32m+[m[32m| Verify SELinux enforcing mode | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:19: trailing whitespace.
-[32m+[m[32m| Configure NFS export | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:20: trailing whitespace.
-[32m+[m[32m| Configure AutoFS client mount | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:21: trailing whitespace.
-[32m+[m[32m| Run system report script | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:22: trailing whitespace.
-[32m+[m[32m| Test user creation script | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:23: trailing whitespace.
-[32m+[m[32m| Test backup and restore | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:24: trailing whitespace.
-[32m+[m[32m| Complete reboot validation | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:25: trailing whitespace.
-[32m+[m[32m| Add personal screenshots and notes | Not started | |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:26: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/completion-checklist.md:27: trailing whitespace.
-[32m+[m[32mAllowed status values: `Not started`, `In progress`, `Completed`.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:1: trailing whitespace.
-[32m+[m[32m# Network plan[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:2: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:3: trailing whitespace.
-[32m+[m[32mThe lab uses a private virtual network shared by both virtual machines.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:4: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:5: trailing whitespace.
-[32m+[m[32m| Host | Example address | Purpose |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:6: trailing whitespace.
-[32m+[m[32m|---|---|---|[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:7: trailing whitespace.
-[32m+[m[32m| linux-server01 | 192.168.56.10/24 | NFS server and administration |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:8: trailing whitespace.
-[32m+[m[32m| linux-client01 | 192.168.56.20/24 | SSH and NFS client |[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:9: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:10: trailing whitespace.
-[32m+[m[32mThese are example addresses. Use the addresses assigned by your own VMware or VirtualBox network.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:11: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:12: trailing whitespace.
-[32m+[m[32mCheck configuration:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:13: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:14: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:15: trailing whitespace.
-[32m+[m[32mip -br address[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:16: trailing whitespace.
-[32m+[m[32mip route[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:17: trailing whitespace.
-[32m+[m[32mnmcli device status[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:18: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:19: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:20: trailing whitespace.
-[32m+[m[32mConnectivity tests:[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:21: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:22: trailing whitespace.
-[32m+[m[32m```bash[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:23: trailing whitespace.
-[32m+[m[32mping -c 4 <other-vm-ip>[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:24: trailing whitespace.
-[32m+[m[32mgetent hosts linux-server01[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:25: trailing whitespace.
-[32m+[m[32mgetent hosts linux-client01[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/network-plan.md:26: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:1: trailing whitespace.
-[32m+[m[32m# Troubleshooting log[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:2: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:3: trailing whitespace.
-[32m+[m[32mRecord only issues that you personally encountered in your lab.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:4: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:5: trailing whitespace.
-[32m+[m[32m## Entry template[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:6: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:7: trailing whitespace.
-[32m+[m[32m### Issue title[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:8: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:9: trailing whitespace.
-[32m+[m[32m- **Date:**[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:10: trailing whitespace.
-[32m+[m[32m- **Machine:**[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:11: trailing whitespace.
-[32m+[m[32m- **Task:**[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:12: trailing whitespace.
-[32m+[m[32m- **Expected result:**[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:13: trailing whitespace.
-[32m+[m[32m- **Actual result / exact error:**[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:14: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:15: trailing whitespace.
-[32m+[m[32m**Commands and checks:**[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:16: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:17: trailing whitespace.
-[32m+[m[32m```text[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:18: trailing whitespace.
-[32m+[m[32mPaste sanitized output here.[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:19: trailing whitespace.
-[32m+[m[32m```[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:20: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:21: trailing whitespace.
-[32m+[m[32m- **Root cause:**[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:22: trailing whitespace.
-[32m+[m[32m- **Fix applied:**[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:23: trailing whitespace.
-[32m+[m[32m- **Verification after the fix:**[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:24: trailing whitespace.
-[32m+[m[32m- **What I learned:**[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:25: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:26: trailing whitespace.
-[32m+[m[32m---[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:27: trailing whitespace.
-[32m+[m[41m[m
-enterprise-linux-administration-complete (2)/enterprise-linux-administration/docs/troubleshooting-log.md:28: trailing whitespace.
-[32m+[m[32mAdd a new entry above this line for each real issue. Do not copy an example incident and present it as your own.[m[41m[m
