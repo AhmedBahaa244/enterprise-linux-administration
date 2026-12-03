@@ -1,0 +1,17 @@
+flowchart TB
+    Admin[Administrator workstation]
+    Client[linux-client01<br/>Rocky Linux 9]
+    Server[linux-server01<br/>Rocky Linux 9]
+    SSH[SSH administration]
+    Storage[(LVM logical volume<br/>XFS mounted at /data)]
+    Export[NFS export<br/>/srv/nfs/shared]
+    AutoFS[AutoFS mount<br/>/mnt/nfs/shared]
+    Security[firewalld + SELinux]
+
+    Admin --> SSH --> Server
+    Client -->|SSH and network tests| Server
+    Server --> Storage
+    Server --> Export
+    Client -->|NFS request| Export
+    Export --> AutoFS
+    Security -. protects .- Server

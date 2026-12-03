@@ -1,0 +1,2 @@
+# Example only. Replace the subnet with your private lab subnet.
+# /srv/nfs/shared 192.168.56.0/24(rw,sync,root_squash)

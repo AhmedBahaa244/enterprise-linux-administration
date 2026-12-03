@@ -1,0 +1,3 @@
+# Disposable sample accounts for the lab.
+labuser1
+labuser2

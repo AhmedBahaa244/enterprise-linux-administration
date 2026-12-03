@@ -1,0 +1,2 @@
+# Example entry for /etc/auto.nfs
+# shared  -fstype=nfs,rw,soft,timeo=30  linux-server01:/srv/nfs/shared
