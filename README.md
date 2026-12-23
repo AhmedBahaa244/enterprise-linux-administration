@@ -104,6 +104,7 @@ enterprise-linux-administration/
 │   ├── 07-bash-automation.md
 │   ├── 08-troubleshooting.md
 │   ├── 09-validation.md
+│   ├── commands-reference.md
 │   ├── completion-checklist.md
 │   ├── network-plan.md
 │   └── troubleshooting-log.md
@@ -200,6 +201,27 @@ sudo ./scripts/backup_directory.sh ~/lab-test/source ~/lab-test/backups
 Work through `docs/09-validation.md`, including the reboot test, then set each row of
 `docs/completion-checklist.md` to `In progress` or `Completed` as it passes. Save the output you
 relied on under `evidence/`, with anything sensitive trimmed out.
+
+## The names and paths this lab uses
+
+Every guide uses the same names, so they are worth having in one place. If your
+own lab uses different ones, change them in the guide you are working from and
+keep them consistent after that.
+
+| What | Value | Where it comes from |
+| --- | --- | --- |
+| Server hostname | `linux-server01`, `192.168.56.10` | [network plan](docs/network-plan.md) |
+| Client hostname | `linux-client01`, `192.168.56.20` | [network plan](docs/network-plan.md) |
+| Admin group | `linuxadmins` | [02](docs/02-users-permissions.md) |
+| Users | `ahmedlab`, `testuser` (the scripts also create `labuser1` and `labuser2`) | [02](docs/02-users-permissions.md), `sample-data/users-to-create.txt` |
+| Shared directory | `/srv/team`, mode `2770`, owner `root:linuxadmins` | [02](docs/02-users-permissions.md) |
+| Extra disk on the server | `/dev/sdb`, 10 GB, unused | [01](docs/01-lab-setup.md) |
+| Volume group and logical volume | `vg_data` / `lv_shared`, 6 GB | [03](docs/03-storage-lvm.md) |
+| Filesystem and mountpoint | XFS on `/data` | [03](docs/03-storage-lvm.md) |
+| NFS export | `/srv/nfs/shared` to `192.168.56.0/24`, `rw,sync,root_squash` | [06](docs/06-nfs-autofs.md) |
+| NFS group | `nfsusers` | [06](docs/06-nfs-autofs.md) |
+| AutoFS map | `/etc/auto.nfs`, mounted at `/mnt/nfs/shared`, timeout 60 | [06](docs/06-nfs-autofs.md) |
+| Ports | 22 for SSH, 2049 and the rpcbind and mountd services for NFS | [04](docs/04-networking-ssh.md), [06](docs/06-nfs-autofs.md) |
 
 ## In progress
 
