@@ -15,6 +15,27 @@ That is on purpose. The checklist, the validation guide and the troubleshooting 
 to record what happens on real machines, and they are empty until someone runs the lab and fills
 them in.
 
+## Start here
+
+The guides are meant to be done in order, on two machines. If you only have one,
+do everything on the server and skip the steps that need a second host; each
+guide says which ones those are.
+
+| Step | Guide | What you should have at the end |
+| --- | --- | --- |
+| 1 | [Lab setup](docs/01-lab-setup.md) | two Rocky Linux 9 VMs, hostnames set, packages updated, time synced, the machines able to reach each other |
+| 2 | [Users and permissions](docs/02-users-permissions.md) | a `linuxadmins` group, two users, a sudoers rule that passes `visudo -c`, and a shared directory with the setgid bit |
+| 3 | [Storage](docs/03-storage-lvm.md) | an LVM logical volume with XFS on it, mounted at `/data`, and still mounted after a reboot |
+| 4 | [Networking and SSH](docs/04-networking-ssh.md) | `/etc/hosts` entries that resolve both machines, sshd hardened, the firewall allowing SSH |
+| 5 | [Services and security](docs/05-services-security.md) | a service you can start, stop and read the journal for; firewalld with named services; SELinux left enforcing, with its denials read rather than disabled |
+| 6 | [NFS and AutoFS](docs/06-nfs-autofs.md) | an export on the server, a working temporary mount, then an AutoFS mount that appears on access |
+| 7 | [Bash automation](docs/07-bash-automation.md) | the four scripts run and produce what they claim |
+| 8 | [Troubleshooting](docs/08-troubleshooting.md) | a method to follow, and the incident log template you fill in when something breaks |
+| 9 | [Validation](docs/09-validation.md) | every check green, `docs/completion-checklist.md` filled in, output saved under `evidence/` |
+
+[docs/commands-reference.md](docs/commands-reference.md) is the same commands as
+one page, grouped by area, if you want to look one up instead of reading a guide.
+
 ## What is in this repository today
 
 | Area | What actually exists | Files |
@@ -118,12 +139,41 @@ disposable lab machine, and none of them has an automated test in this repositor
 
 Follow `docs/01-lab-setup.md`: two Rocky Linux 9 VMs, the server with a second 10 GB virtual disk
 that is only used for the LVM exercise, both on the same private network, hostnames set, packages
-updated.
+updated. Before you go on, check the two machines can see each other:
+
+```bash
+hostnamectl
+ip -br address
+ping -c 4 192.168.56.20     # the client, from the server
+```
 
 ### 2. Work through the guides in order
 
 `02` users and permissions, `03` storage, `04` networking and SSH, `05` services and security,
 `06` NFS and AutoFS. Each guide ends with its own verification commands; run them before moving on.
+If you want the short version of each, these are the commands that prove the step worked:
+
+```bash
+# after 02 - users, sudo and the shared directory
+id ahmedlab; getent group linuxadmins; sudo visudo -c; ls -ld /srv/team
+
+# after 03 - storage
+sudo pvs; sudo vgs; sudo lvs; findmnt /data; df -hT /data
+
+# after 04 - network and SSH, from the client
+getent hosts linux-server01; ssh ahmedlab@linux-server01
+
+# after 05 - firewall and SELinux
+getenforce; sudo firewall-cmd --state; sudo firewall-cmd --list-all
+
+# after 06 - NFS and AutoFS, on the server then the client
+sudo exportfs -v
+findmnt /mnt/nfs/shared
+```
+
+Anything that fails there is what `docs/08-troubleshooting.md` is for, and
+`docs/commands-reference.md` has the full list of commands with a link to the
+section that explains each one.
 
 ### 3. Run the scripts
 
